@@ -1,0 +1,11 @@
+// Thanawala family RSVP settings. Paste your Apps Script Web app URL into scriptUrl (see SETUP.md).
+window.RSVP_CONFIG = {
+  scriptUrl: '',
+  hostLine: 'The Thanawala Family',
+  relation: 'of our beloved son',
+  first: 'Aliasgar',
+  second: 'Zahra',
+  signOff: 'With love, the Thanawala family',
+  eventISO: '2026-12-06T19:00:00+05:30',
+  music: 'music.mp3'
+};

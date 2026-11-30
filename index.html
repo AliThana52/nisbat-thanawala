@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nisbat Jaman · Zahra &amp; Aliasgar</title>
+<meta name="description" content="You're invited to the Nisbat Jaman of Zahra and Aliasgar on Sunday, 6 December 2026. Please RSVP.">
+<meta property="og:title" content="You're invited · Nisbat Jaman of Zahra &amp; Aliasgar">
+<meta property="og:description" content="Sunday, 6 December 2026 · Garnet Hall, Al Sa'adah. Tap to RSVP.">
+<meta property="og:image" content="invite.jpg">
+<meta name="theme-color" content="#5A0A12">
+<script src="config.js"></script>
+<style>
+@font-face{font-family:"Great Vibes";src:url(GreatVibes-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Cinzel";src:url(Cinzel.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(CormorantGaramond.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(CormorantGaramond-Italic.woff2) format("woff2");font-style:italic;font-weight:300 700;font-display:swap}
+@font-face{font-family:"Amiri";src:url(Amiri-Regular.woff2) format("woff2");font-display:swap}
+[hidden]{display:none!important}
+/* Layout: one long keepsake scroll on ivory paper, red velvet and roses at the corners, a velvet band for the countdown. Single light theme by choice: it mirrors the printed invite. */
+:root{
+  --paper:#FBF3E4; --paper-2:#F4E4C8; --card:#FFFAF1;
+  --velvet:#8B1520; --velvet-deep:#560A12; --rose:#B2283A;
+  --gold:#B07F2E; --gold-2:#D9B464; --gold-soft:#E9D3A3;
+  --ink:#3B1A12; --ink-soft:#6E4A3A;
+  --script:"Great Vibes","Snell Roundhand",cursive;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --caps:"Cinzel","Trajan Pro",Georgia,serif;
+  --arabic:"Amiri","Traditional Arabic",serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(120% 70% at 50% 0%,rgba(255,255,255,.7),transparent 60%),radial-gradient(90% 60% at 50% 100%,rgba(217,180,100,.18),transparent 70%)}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{position:relative;max-width:620px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{position:relative;padding-block:56px}
+h1,h2,h3{margin:0;font-weight:500;text-wrap:balance}
+.center{text-align:center}
+.kicker{font-family:var(--caps);font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.script{font-family:var(--script);font-weight:400;color:var(--velvet);line-height:1.05}
+.muted{color:var(--ink-soft)}
+.flourish{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold);margin:18px auto}
+.flourish::before,.flourish::after{content:"";height:1px;width:min(110px,26vw);background:linear-gradient(90deg,transparent,var(--gold-2),transparent)}
+.flourish svg{width:20px;height:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;border:1.5px solid var(--gold);background:transparent;font-family:var(--caps);font-size:14px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--velvet);transition:background .2s,color .2s,transform .1s}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:linear-gradient(180deg,#9A1C27,var(--velvet-deep));border-color:var(--gold-2);color:#FFF3DC;box-shadow:0 10px 24px -12px rgba(86,10,18,.7),inset 0 0 0 1px rgba(233,211,163,.35)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn:not(.primary):hover{background:rgba(176,127,46,.08)}
+
+/* ---------- music toggle ---------- */
+#music{position:fixed;z-index:20;top:calc(env(safe-area-inset-top,0px) + 44px);right:calc(env(safe-area-inset-right,0px) + 14px);display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--gold-2);background:rgba(255,250,241,.88);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-family:var(--caps);font-size:12px;letter-spacing:.14em;color:var(--velvet)}
+#music svg{width:16px;height:16px}
+#music[aria-pressed="true"] .bars i{animation:bar .9s ease-in-out infinite}
+.bars{display:inline-flex;gap:2px;align-items:flex-end;height:14px}
+.bars i{width:3px;height:5px;background:var(--gold);border-radius:1px}
+.bars i:nth-child(2){animation-delay:.2s!important}.bars i:nth-child(3){animation-delay:.4s!important}
+@keyframes bar{50%{height:14px}}
+
+/* ---------- hero ---------- */
+.hero{padding-block:84px 40px;overflow:hidden}
+.decor-tl,.decor-tr{position:absolute;top:0;width:min(250px,44vw);pointer-events:none;z-index:0}
+.decor-tl{left:0}.decor-tr{right:0;transform:scaleX(-1)}
+.hero .wrap{z-index:1;display:grid;justify-items:center;text-align:center;gap:6px}
+.hero .logo{width:min(150px,38vw);margin-top:36px;filter:drop-shadow(0 6px 10px rgba(122,82,20,.2))}
+.bism{font-family:var(--arabic);font-size:30px;color:var(--velvet);margin:12px 0 2px;direction:rtl}
+.hero .kicker{margin-top:14px}
+.for{font-style:italic;font-size:21px;margin-top:18px}
+.guest{font-family:var(--script);font-size:clamp(48px,13vw,74px);color:var(--velvet);line-height:1.1;margin:2px 0 4px;overflow-wrap:anywhere}
+.seats{display:inline-block;margin-top:8px;padding:8px 20px;border-radius:999px;background:var(--card);border:1px solid var(--gold-soft);font-size:18px}
+.seats b{font-family:var(--caps);font-weight:600;color:var(--velvet);font-size:20px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+
+/* ---------- couple ---------- */
+.couple .wrap{text-align:center}
+.couple .host{font-family:var(--caps);font-size:18px;letter-spacing:.2em;text-transform:uppercase;color:var(--velvet)}
+.couple .title{font-size:clamp(62px,17vw,92px);margin:8px 0 4px}
+.couple .of{font-style:italic;font-size:20px}
+.couple .names{font-family:var(--script);font-size:clamp(46px,12vw,64px);color:var(--ink);line-height:1.15}
+.couple .names em{font-style:normal;font-size:.55em;color:var(--rose);margin:0 10px}
+.tag{display:inline-block;margin-top:18px;padding:8px 22px;border:1px solid var(--gold-2);border-radius:999px;font-family:var(--serif);font-weight:700;font-size:21px;letter-spacing:.02em;color:var(--velvet);background:var(--card)}
+.tag span{color:var(--rose)}
+
+/* ---------- invitation card ---------- */
+.card-invite{margin:30px auto 0;max-width:420px;padding:10px;background:var(--card);border-radius:6px;box-shadow:0 30px 50px -28px rgba(86,10,18,.45),0 0 0 1px var(--gold-soft)}
+.card-invite img{border-radius:3px;width:100%}
+.card-invite figcaption{font-style:italic;font-size:16px;color:var(--ink-soft);text-align:center;padding:10px 0 2px}
+
+/* ---------- details ---------- */
+.details h2{font-size:clamp(46px,12vw,60px)}
+.detail-list{display:grid;gap:14px;margin-top:24px}
+.detail{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;padding:16px 18px;background:var(--card);border:1px solid var(--gold-soft);border-radius:16px}
+.detail .ic{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#9A1C27,var(--velvet-deep));color:var(--gold-2)}
+.detail .ic svg{width:24px;height:24px}
+.detail .lbl{font-family:var(--caps);font-size:12px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.detail .val{font-size:21px;font-weight:600;line-height:1.3}
+.detail .sub{font-size:17px;font-style:italic;color:var(--ink-soft)}
+.details .actions{display:flex;justify-content:center;margin-top:22px}
+
+/* ---------- countdown ---------- */
+.band{background:linear-gradient(180deg,#7A111B,var(--velvet-deep));color:#FFF0D6;text-align:center;box-shadow:inset 0 1px 0 rgba(233,211,163,.4),inset 0 -1px 0 rgba(233,211,163,.4)}
+.band::before,.band::after{content:"";position:absolute;left:0;right:0;height:10px;background:repeating-linear-gradient(90deg,var(--gold-2) 0 2px,transparent 2px 14px);opacity:.5}
+.band::before{top:8px}.band::after{bottom:8px}
+.band .kicker{color:var(--gold-2)}
+.timer{display:flex;justify-content:center;gap:clamp(8px,3vw,18px);margin-top:18px}
+.unit{min-width:0;width:clamp(64px,19vw,96px);padding:12px 0 10px;border:1px solid rgba(233,211,163,.45);border-radius:14px;background:rgba(255,240,214,.06)}
+.unit b{display:block;font-family:var(--caps);font-weight:600;font-size:clamp(28px,8vw,40px);line-height:1;font-variant-numeric:tabular-nums;color:#FFE7B8}
+.unit span{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-2)}
+.band .cap{font-style:italic;margin:16px 0 0;color:#F2D9B4}
+
+/* ---------- rsvp ---------- */
+.rsvp h2{font-size:clamp(50px,13vw,66px)}
+form{display:grid;gap:18px;margin-top:22px;padding:24px 20px;background:var(--card);border:1px solid var(--gold-soft);border-radius:22px;box-shadow:0 24px 44px -32px rgba(86,10,18,.45)}
+.field{display:grid;gap:8px}
+.field > label,.legend{font-family:var(--caps);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.choice{position:relative}
+.choice input{position:absolute;opacity:0;inset:0}
+.choice span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:78px;padding:10px;border:1.5px solid var(--gold-soft);border-radius:16px;text-align:center;font-size:19px;font-weight:600;line-height:1.2;cursor:pointer;transition:all .15s}
+.choice span small{font-weight:500;font-style:italic;font-size:15px;color:var(--ink-soft)}
+.choice input:checked + span{border-color:var(--velvet);background:linear-gradient(180deg,#9A1C27,var(--velvet-deep));color:#FFF3DC}
+.choice input:checked + span small{color:var(--gold-soft)}
+.choice input:focus-visible + span{outline:2px solid var(--gold);outline-offset:3px}
+.stepper{display:flex;align-items:center;justify-content:center;gap:16px}
+.stepper button{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--gold);background:transparent;font-size:26px;line-height:1;color:var(--velvet)}
+.stepper button:disabled{opacity:.35;cursor:default}
+.stepper output{min-width:70px;text-align:center;font-family:var(--caps);font-size:34px;font-weight:600;color:var(--velvet);font-variant-numeric:tabular-nums}
+.hint{font-size:16px;font-style:italic;color:var(--ink-soft);text-align:center}
+input[type=text],textarea{width:100%;font:inherit;font-size:18px;color:var(--ink);background:#fff;border:1.5px solid var(--gold-soft);border-radius:12px;padding:12px 14px}
+input[type=text]:focus,textarea:focus{outline:none;border-color:var(--gold)}
+textarea{min-height:96px;resize:vertical}
+.err{color:var(--rose);font-size:16px;text-align:center;min-height:0}
+form .btn{width:100%;font-size:15px;min-height:56px}
+
+.done{display:grid;justify-items:center;gap:8px;margin-top:22px;padding:30px 22px;text-align:center;background:var(--card);border:1px solid var(--gold-soft);border-radius:22px}
+.done .script{font-size:clamp(48px,13vw,64px)}
+.done p{margin:0}
+.done .btn{margin-top:14px}
+
+/* ---------- footer ---------- */
+footer{position:relative;overflow:hidden;padding-block:56px 230px;text-align:center}
+footer .decor-br{position:absolute;right:0;bottom:0;width:min(130px,30vw);pointer-events:none}
+footer .decor-bl{position:absolute;left:0;bottom:0;width:min(130px,30vw);pointer-events:none;transform:scaleX(-1)}
+footer .script{font-size:clamp(40px,11vw,54px)}
+footer .sign{font-family:var(--caps);letter-spacing:.18em;text-transform:uppercase;font-size:14px;color:var(--gold);margin-top:10px}
+footer a{display:inline-block;margin-top:22px;font-size:16px;color:var(--ink-soft)}
+
+.preview{position:relative;z-index:2;margin:0 auto;max-width:620px;padding:8px 16px;font-size:14px;text-align:center;background:#FFF3D6;border-bottom:1px solid var(--gold-soft);color:var(--ink-soft)}
+.notfound{margin-top:12px;font-size:17px;font-style:italic;color:var(--rose)}
+
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:30}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div class="preview" id="preview" hidden>Preview: this page isn't connected to the Google Sheet yet, so replies aren't saved.</div>
+
+<button id="music" type="button" aria-pressed="false" hidden><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span id="musicLabel">Music on</span></button>
+<audio id="audio" preload="none" loop></audio>
+
+<header class="hero" id="top">
+  <img class="decor-tl" src="roses_tl.webp" alt="">
+  <img class="decor-tr" src="roses_tl.webp" alt="">
+  <div class="wrap">
+    <img class="logo" src="logo.webp" alt="A and Z monogram in a gold laurel heart">
+    <div class="bism" lang="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+    <div class="kicker">You're invited · Please RSVP</div>
+    <div class="for" id="forLine">A special invitation for</div>
+    <div class="guest" id="guestName">our dear family &amp; friends</div>
+    <div class="seats" id="seatsPill" hidden><span>We've saved <b id="seatsNum">2</b> <span id="seatsWord">seats</span> for you</span></div>
+    <div class="notfound" id="notFound" hidden>We couldn't find this invitation link. You can still RSVP below with your name.</div>
+    <div class="actions">
+      <a class="btn primary" href="#rsvp">RSVP now</a>
+      <a class="btn" href="#invitation">See the invitation</a>
+    </div>
+  </div>
+</header>
+
+<section class="couple" id="invitation">
+  <div class="wrap">
+    <div class="flourish" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l2.2 5.3L20 8l-4.3 3.8L17 18l-5-3-5 3 1.3-6.2L4 8l5.8-.7z"/></svg></div>
+    <div class="host" id="hostLine">The Bharmal Family</div>
+    <div class="of">invites you to grace the</div>
+    <h1 class="script title">Nisbat Jaman</h1>
+    <div class="of" id="relation">of our beloved daughter</div>
+    <div class="names"><span id="first">Zahra</span><em>with</em><span id="second">Aliasgar</span></div>
+    <div class="tag">#ZahraKiKhush<span>Ali</span></div>
+    <figure class="card-invite" id="inviteCard">
+      <img id="inviteImg" src="invite.jpg" alt="The Nisbat Jaman invitation card" loading="lazy">
+      <figcaption>Tap and hold to save the invitation</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="details" id="details">
+  <div class="wrap center">
+    <div class="kicker">The details</div>
+    <h2 class="script">Join us for the evening</h2>
+    <div class="detail-list" style="text-align:left">
+      <div class="detail">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div>
+        <div><div class="lbl">Date</div><div class="val">Sunday, 6th December 2026</div><div class="sub">27th Jumadil Ukhra 1448 H</div></div>
+      </div>
+      <div class="detail">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
+        <div><div class="lbl">Darees &amp; Dinner</div><div class="val">7:00 pm onwards</div></div>
+      </div>
+      <div class="detail">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0113 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></div>
+        <div><div class="lbl">Venue</div><div class="val">Garnet Hall, Al Sa'adah</div><div class="sub">Bhendi Bazaar, Mumbai</div></div>
+      </div>
+    </div>
+    <div class="actions"><a class="btn" id="mapsBtn" href="https://www.google.com/maps/search/?api=1&query=Garnet+Hall+Al+Saadah+Bhendi+Bazaar+Mumbai" target="_blank" rel="noopener">Get directions ↗</a></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="kicker">Counting down to the jaman</div>
+    <div class="timer" role="timer" aria-live="off">
+      <div class="unit"><b id="cd-d">00</b><span>Days</span></div>
+      <div class="unit"><b id="cd-h">00</b><span>Hours</span></div>
+      <div class="unit"><b id="cd-m">00</b><span>Mins</span></div>
+      <div class="unit"><b id="cd-s">00</b><span>Secs</span></div>
+    </div>
+    <p class="cap" id="cdCap">Inshallah, see you soon.</p>
+  </div>
+</section>
+
+<section class="rsvp" id="rsvp">
+  <div class="wrap center">
+    <div class="kicker">Kindly reply</div>
+    <h2 class="script">Will you join us?</h2>
+    <p class="muted" id="rsvpIntro" style="margin:6px 0 0">Your reply helps us plan the jaman.</p>
+
+    <form id="form" novalidate>
+      <div class="field" id="nameField" hidden>
+        <label for="name">Your name</label>
+        <input id="name" type="text" autocomplete="name" placeholder="e.g. Mustafa Bhai &amp; family" maxlength="80">
+      </div>
+      <fieldset>
+        <legend class="legend">Will you attend?</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="reply" value="Yes" id="replyYes"><span>Yes, Inshallah<small>We'll be there</small></span></label>
+          <label class="choice"><input type="radio" name="reply" value="No" id="replyNo"><span>Sorry, we can't<small>Our duas are with you</small></span></label>
+        </div>
+      </fieldset>
+      <div class="field" id="countField" hidden>
+        <span class="legend" id="countLabel">How many people are coming?</span>
+        <div class="stepper">
+          <button type="button" id="minus" aria-label="One fewer">−</button>
+          <output id="count" aria-live="polite">1</output>
+          <button type="button" id="plus" aria-label="One more">+</button>
+        </div>
+        <div class="hint" id="countHint">of 2 seats saved for you</div>
+      </div>
+      <div class="field">
+        <label for="message">A message for Zahra &amp; Aliasgar <span style="text-transform:none;letter-spacing:0;font-family:var(--serif);font-style:italic">(optional)</span></label>
+        <textarea id="message" maxlength="500" placeholder="A dua, a wish, a few kind words…"></textarea>
+      </div>
+      <div class="err" id="err" role="alert"></div>
+      <button class="btn primary" type="submit" id="submit">Send my RSVP</button>
+    </form>
+
+    <div class="done" id="done" hidden>
+      <div class="script" id="doneTitle">Shukran!</div>
+      <p id="doneText">We've noted your reply.</p>
+      <button class="btn" type="button" id="change">Change my reply</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img class="decor-br" src="roses_br.webp" alt="">
+  <img class="decor-bl" src="roses_br.webp" alt="">
+  <div class="wrap">
+    <div class="script">We look forward to welcoming you</div>
+    <div class="sign" id="sign">With love, the Bharmal family</div>
+    <a href="#top">Back to the top ↑</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  const C = Object.assign({
+    hostLine: 'The Bharmal Family', relation: 'of our beloved daughter', first: 'Zahra', second: 'Aliasgar',
+    signOff: 'With love, the Bharmal family', scriptUrl: '', music: 'music.mp3',
+    eventISO: '2026-12-06T19:00:00+05:30', maxWalkIn: 10
+  }, window.RSVP_CONFIG || {});
+  const $ = (id) => document.getElementById(id);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ---------- static text from config ----------
+  $('hostLine').textContent = C.hostLine; $('relation').textContent = C.relation;
+  $('first').textContent = C.first; $('second').textContent = C.second; $('sign').textContent = C.signOff;
+  $('inviteImg').addEventListener('error', () => { $('inviteCard').hidden = true; });
+
+  // ---------- countdown ----------
+  const target = new Date(C.eventISO).getTime();
+  const pad = (n) => String(n).padStart(2, '0');
+  function tick() {
+    let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+    $('cd-d').textContent = pad(Math.floor(s / 86400)); s %= 86400;
+    $('cd-h').textContent = pad(Math.floor(s / 3600)); s %= 3600;
+    $('cd-m').textContent = pad(Math.floor(s / 60)); $('cd-s').textContent = pad(s % 60);
+    if (target - Date.now() <= 0) $('cdCap').textContent = 'The jaman is here. Alhamdulillah.';
+  }
+  tick(); setInterval(tick, 1000);
+
+  // ---------- music ----------
+  const audio = $('audio'), mBtn = $('music');
+  if (C.music) {
+    audio.src = C.music;
+    fetch(C.music, { method: 'HEAD' }).then(r => { if (r.ok) mBtn.hidden = false; }).catch(() => {});
+    mBtn.addEventListener('click', () => {
+      if (audio.paused) { audio.volume = .55; audio.play().then(() => setMusic(true)).catch(() => setMusic(false)); }
+      else { audio.pause(); setMusic(false); }
+    });
+  }
+  function setMusic(on) { mBtn.setAttribute('aria-pressed', on); $('musicLabel').textContent = on ? 'Music off' : 'Music on'; }
+
+  // ---------- guest ----------
+  const code = (new URLSearchParams(location.search).get('g') || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
+  const demo = !C.scriptUrl;
+  let guest = null;     // {name, seats, reply}
+  let count = 1, maxCount = C.maxWalkIn;
+  if (demo) $('preview').hidden = false;
+
+  function showGuest() {
+    if (guest) {
+      $('guestName').textContent = guest.name;
+      const n = guest.seats; $('seatsNum').textContent = n; $('seatsWord').textContent = n === 1 ? 'seat' : 'seats';
+      $('seatsPill').hidden = false; $('nameField').hidden = true;
+      maxCount = n; $('countHint').textContent = 'of ' + n + (n === 1 ? ' seat' : ' seats') + ' saved for you';
+      $('rsvpIntro').textContent = 'Let us know how many of you are coming.';
+      if (guest.reply && guest.reply.reply) showDone(guest.reply.reply, guest.reply.people, true);
+    } else {
+      $('nameField').hidden = false; maxCount = C.maxWalkIn; $('countHint').textContent = 'including you';
+    }
+    setCount(Math.min(count, maxCount));
+  }
+
+  async function loadGuest() {
+    if (!code) { showGuest(); return; }
+    if (demo) { guest = { name: 'Guest Name & Family', seats: 4, reply: null }; showGuest(); return; }
+    try {
+      const r = await fetch(C.scriptUrl + '?g=' + encodeURIComponent(code));
+      const d = await r.json();
+      if (d.ok && d.name) guest = { name: d.name, seats: Math.max(1, d.seats | 0), reply: d.reply };
+      else $('notFound').hidden = false;
+    } catch (e) { $('notFound').hidden = false; }
+    showGuest();
+  }
+
+  // ---------- form ----------
+  function setCount(n) {
+    count = Math.max(1, Math.min(maxCount, n)); $('count').textContent = count;
+    $('minus').disabled = count <= 1; $('plus').disabled = count >= maxCount;
+  }
+  $('minus').onclick = () => setCount(count - 1);
+  $('plus').onclick = () => setCount(count + 1);
+  document.querySelectorAll('input[name=reply]').forEach(r => r.addEventListener('change', () => {
+    $('countField').hidden = !$('replyYes').checked; $('err').textContent = '';
+  }));
+  ['name', 'message'].forEach(id => $(id).addEventListener('input', () => { $('err').textContent = ''; }));
+
+  $('form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const choice = document.querySelector('input[name=reply]:checked');
+    const name = $('name').value.trim();
+    if (!guest && !name) { $('err').textContent = 'Please enter your name.'; $('name').focus(); return; }
+    if (!choice) { $('err').textContent = 'Please choose whether you can attend.'; return; }
+    const payload = { code: guest ? code : '', name: guest ? guest.name : name, reply: choice.value,
+      people: choice.value === 'Yes' ? count : 0, message: $('message').value.trim() };
+    const btn = $('submit'); btn.disabled = true; btn.textContent = 'Sending…';
+    try {
+      if (!demo) {
+        const r = await fetch(C.scriptUrl, { method: 'POST', body: JSON.stringify(payload) });
+        const d = await r.json();
+        if (!d.ok) throw new Error(d.error || 'failed');
+        payload.people = d.people;
+      }
+      showDone(payload.reply, payload.people, false);
+    } catch (err) {
+      $('err').textContent = "Your reply didn't go through. Check your internet connection and try again.";
+    } finally { btn.disabled = false; btn.textContent = 'Send my RSVP'; }
+  });
+
+  function showDone(reply, people, earlier) {
+    $('form').hidden = true; $('done').hidden = false;
+    if (reply === 'Yes') {
+      $('doneTitle').textContent = 'Shukran!';
+      $('doneText').textContent = (earlier ? 'You replied that ' : "We've noted ") + people + (people === 1 ? ' person is' : ' people are') + ' coming. We look forward to seeing you on 6th December, Inshallah.';
+      if (!earlier) burst();
+    } else {
+      $('doneTitle').textContent = 'We will miss you';
+      $('doneText').textContent = (earlier ? 'You replied that you can\'t make it. ' : 'Thank you for letting us know. ') + 'Please keep Zahra and Aliasgar in your duas.';
+    }
+    if (!earlier) $('done').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+  }
+  $('change').onclick = () => { $('done').hidden = true; $('form').hidden = false; };
+
+  // ---------- confetti: gold flecks and rose petals ----------
+  const cv = $('confetti'), cx = cv.getContext('2d'); let parts = [], raf = 0;
+  function size() { const r = devicePixelRatio || 1; cv.width = innerWidth * r; cv.height = innerHeight * r; cx.setTransform(r, 0, 0, r, 0, 0); }
+  size(); addEventListener('resize', size);
+  function burst() {
+    if (reduce) return;
+    const cols = ['#D9B464', '#B07F2E', '#F1DBA6', '#8B1520', '#B2283A'];
+    for (let i = 0; i < 140; i++) parts.push({ x: innerWidth / 2 + (Math.random() - .5) * 160, y: innerHeight * .45, vx: (Math.random() - .5) * 11, vy: -Math.random() * 11 - 3,
+      r: Math.random() * 6.3, vr: (Math.random() - .5) * .25, s: Math.random() * 6 + 5, c: cols[i % cols.length], petal: i % 5 >= 3, life: 0 });
+    if (!raf) loop();
+  }
+  function loop() {
+    cx.clearRect(0, 0, innerWidth, innerHeight);
+    parts = parts.filter(p => p.y < innerHeight + 30 && p.life < 300);
+    for (const p of parts) {
+      p.vy += .22; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr; p.life++;
+      cx.save(); cx.translate(p.x, p.y); cx.rotate(p.r); cx.fillStyle = p.c;
+      if (p.petal) { cx.beginPath(); cx.ellipse(0, 0, p.s * .9, p.s * .55, 0, 0, Math.PI * 2); cx.fill(); }
+      else cx.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2);
+      cx.restore();
+    }
+    raf = parts.length ? requestAnimationFrame(loop) : 0;
+  }
+
+  loadGuest();
+})();
+</script>
+</body>
+</html>
